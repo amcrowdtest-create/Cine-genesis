@@ -1,0 +1,9 @@
+{
+  "name": "CINÉ-GENESIS",
+  "short_name": "CinéGenesis",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#0b1a2b",
+  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]
+}
